@@ -372,6 +372,6 @@ This project is open source and available under MIT License.
 
 ## 👤 Author
 
-Created as a foundational ML project for data science learning by Prathamesh Bhamare.
+Created as a foundational ML project for data science learning by Mahesh Rawate.
 
-**Last Updated:** November 2025
+**Last Updated:** February 2026
